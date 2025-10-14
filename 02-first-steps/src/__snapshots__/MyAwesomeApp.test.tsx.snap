@@ -1,0 +1,75 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > should match snapshot 1`] = `
+<div>
+  <div
+    data-testid="div-app"
+  >
+    <h1
+      data-testid="first-name-title"
+    >
+      DarioF
+    </h1>
+    <h3
+      data-testid="last-name-title"
+    >
+      Burbano
+    </h3>
+    <p
+      class="mi-clase-favo"
+    >
+      football, socer, pinboll
+    </p>
+    <h1
+      data-testid="h1-app"
+    >
+      Activo
+    </h1>
+    <p
+      style="background-color: blue; padding: 10px; border-radius: 10px; margin-top: 40px;"
+    >
+      {"zipCode":"ABC-123","city":"Bogota"}
+    </p>
+  </div>
+</div>
+`;
+
+exports[`MyAwesomeApp > should match snapshot 2`] = `
+<div
+  data-testid="div-app"
+>
+  <h1
+    data-testid="first-name-title"
+  >
+    DarioF
+  </h1>
+  <h3
+    data-testid="last-name-title"
+  >
+    Burbano
+  </h3>
+  <p
+    class="mi-clase-favo"
+  >
+    football, socer, pinboll
+  </p>
+  <h1
+    data-testid="h1-app"
+  >
+    Activo
+  </h1>
+  <p
+    style="background-color: blue; padding: 10px; border-radius: 10px; margin-top: 40px;"
+  >
+    {"zipCode":"ABC-123","city":"Bogota"}
+  </p>
+</div>
+`;
+
+exports[`MyAwesomeApp > should match spanpshot h1 1`] = `
+<h1
+  data-testid="h1-app"
+>
+  Activo
+</h1>
+`;
